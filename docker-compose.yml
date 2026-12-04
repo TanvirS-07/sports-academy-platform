@@ -10,7 +10,7 @@ name: sports-academy
 
 services:
   db:
-    image: postgres:17.11-bookworm
+    image: postgres:17.12-bookworm
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-academy}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-academy_dev_password}
